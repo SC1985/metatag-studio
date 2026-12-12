@@ -1,0 +1,36 @@
+# Operating systems and local editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+
+# Local work and diagnostics
+*.mtags
+*.log
+*.tmp
+*.bak
+/local-data/
+/private-fixtures/
+
+# Dependencies, builds and test reports
+node_modules/
+/build/
+/dist/
+/out/
+/coverage/
+/test-results/
+*.test
+*.dmg
+*.msi

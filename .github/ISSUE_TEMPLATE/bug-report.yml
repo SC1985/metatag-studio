@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible problem with the project.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use [private reporting](https://github.com/SC1985/metatag-studio/security/advisories/new) for vulnerabilities. Omit private files, keys, paths and identifying metadata.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the version or commit, operating system and browser when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use a synthetic example. Include format and export mode for metadata issues.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

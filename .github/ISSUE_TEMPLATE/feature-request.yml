@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a change to a workflow.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to accomplish?
+      description: Describe the workflow without including client information or private images.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a successful result look like?
+      description: Include an example with invented filenames or metadata if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Current workaround
